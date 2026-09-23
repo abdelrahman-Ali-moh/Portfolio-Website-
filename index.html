@@ -2,132 +2,115 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Abdelrahman Ali — Data Analyst & BI Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:ital,wght@0,400;0,600;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy: #0A1628;
-      --navy-mid: #0F2040;
-      --navy-card: #112244;
-      --blue: #2D7DD2;
-      --blue-light: #4A9AE8;
-      --amber: #F4A623;
-      --amber-dim: rgba(244,166,35,0.15);
-      --white: #F8F9FA;
-      --slate: #8892A0;
-      --slate-dim: rgba(136,146,160,0.12);
-      --border: rgba(45,125,210,0.2);
+      --ink: #17151F;
+      --ink-mid: #1E1B2B;
+      --card: #262138;
+      --gold: #E0A030;
+      --gold-dim: rgba(224,160,48,0.14);
+      --sage: #7FBE8F;
+      --sage-dim: rgba(127,190,143,0.14);
+      --white: #F6F3EC;
+      --slate: #A79FBD;
+      --slate-dim: rgba(167,159,189,0.12);
+      --border: rgba(224,160,48,0.18);
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
 
     body {
-      background: var(--navy);
+      background: var(--ink);
       color: var(--white);
-      font-family: 'Inter', sans-serif;
+      font-family: 'Space Grotesk', sans-serif;
       font-size: 16px;
       line-height: 1.6;
       overflow-x: hidden;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
     }
 
     /* ── NAV ── */
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
-      padding: 1rem 2.5rem;
-      background: rgba(10,22,40,0.85);
+      padding: calc(1rem + env(safe-area-inset-top, 0px)) 2.5rem 1rem;
+      background: rgba(23,21,31,0.88);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
     .nav-logo {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700; font-size: 1.1rem;
+      font-family: 'Fraunces', serif;
+      font-weight: 600; font-size: 1.2rem;
       color: var(--white);
       text-decoration: none;
     }
-    .nav-logo span { color: var(--blue); }
+    .nav-logo span { color: var(--gold); }
     .nav-links { display: flex; gap: 2rem; list-style: none; }
     .nav-links a {
       color: var(--slate);
       text-decoration: none;
       font-size: 0.9rem;
       font-weight: 500;
-      letter-spacing: 0.03em;
       transition: color 0.2s;
     }
     .nav-links a:hover { color: var(--white); }
     .nav-cta {
-      background: var(--blue);
-      color: var(--white) !important;
+      background: var(--gold);
+      color: var(--ink) !important;
       padding: 0.45rem 1.1rem;
-      border-radius: 6px;
+      border-radius: 4px;
       font-size: 0.85rem !important;
+      font-weight: 600 !important;
       transition: background 0.2s !important;
     }
-    .nav-cta:hover { background: var(--blue-light) !important; color: var(--white) !important; }
+    .nav-cta:hover { background: #F0B550; color: var(--ink) !important; }
 
     /* ── HERO ── */
     #hero {
       min-height: 100vh;
       display: flex; align-items: center; justify-content: center;
-      padding: 6rem 2rem 4rem;
+      padding: 7rem 2rem 4rem;
       position: relative;
       overflow: hidden;
     }
-    .hero-grid {
-      position: absolute; inset: 0;
-      background-image:
-        linear-gradient(rgba(45,125,210,0.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(45,125,210,0.06) 1px, transparent 1px);
-      background-size: 60px 60px;
-      pointer-events: none;
+    .hero-strip {
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--gold) 0%, var(--sage) 100%);
     }
     .hero-glow {
-      position: absolute; top: 20%; left: 50%; transform: translateX(-50%);
-      width: 600px; height: 600px;
-      background: radial-gradient(circle, rgba(45,125,210,0.12) 0%, transparent 70%);
+      position: absolute; top: 15%; left: 50%; transform: translateX(-50%);
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(224,160,48,0.10) 0%, transparent 70%);
       pointer-events: none;
     }
     .hero-content { position: relative; max-width: 800px; text-align: center; }
-    .hero-eyebrow {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: var(--amber-dim);
-      border: 1px solid rgba(244,166,35,0.3);
-      border-radius: 100px;
-      padding: 0.3rem 1rem;
-      font-size: 0.8rem;
-      color: var(--amber);
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      margin-bottom: 1.5rem;
-    }
-    .hero-eyebrow::before { content: '●'; font-size: 0.6rem; animation: pulse 2s infinite; }
-    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
     h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2.4rem, 6vw, 4rem);
-      font-weight: 700;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
+      font-family: 'Fraunces', serif;
+      font-size: clamp(2.4rem, 6vw, 4.2rem);
+      font-weight: 600;
+      font-style: italic;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
       margin-bottom: 1rem;
     }
-    h1 .accent { color: var(--blue); }
+    h1 .accent { font-style: normal; color: var(--gold); font-weight: 600; }
     .hero-terminal {
       font-family: 'JetBrains Mono', monospace;
       font-size: 1rem;
-      color: var(--slate);
+      color: var(--sage);
       margin-bottom: 1rem;
       min-height: 1.4em;
     }
     .hero-terminal .cursor {
       display: inline-block;
       width: 2px; height: 1.1em;
-      background: var(--blue);
+      background: var(--sage);
       animation: blink 1s infinite;
       vertical-align: text-bottom;
       margin-left: 2px;
@@ -142,27 +125,27 @@
     }
     .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
     .btn-primary {
-      background: var(--blue);
-      color: var(--white);
+      background: var(--gold);
+      color: var(--ink);
       padding: 0.75rem 1.8rem;
-      border-radius: 8px;
+      border-radius: 4px;
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
       transition: background 0.2s, transform 0.15s;
     }
-    .btn-primary:hover { background: var(--blue-light); transform: translateY(-1px); }
+    .btn-primary:hover { background: #F0B550; transform: translateY(-1px); }
     .btn-outline {
       border: 1px solid var(--border);
       color: var(--white);
       padding: 0.75rem 1.8rem;
-      border-radius: 8px;
+      border-radius: 4px;
       text-decoration: none;
       font-weight: 500;
       font-size: 0.95rem;
       transition: border-color 0.2s, background 0.2s;
     }
-    .btn-outline:hover { border-color: var(--blue); background: var(--slate-dim); }
+    .btn-outline:hover { border-color: var(--gold); background: var(--slate-dim); }
     .hero-stats {
       display: flex; gap: 2.5rem; justify-content: center;
       margin-top: 3rem;
@@ -172,10 +155,10 @@
     }
     .stat-item { text-align: center; }
     .stat-num {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.8rem;
-      font-weight: 700;
-      color: var(--amber);
+      font-family: 'Fraunces', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: var(--sage);
     }
     .stat-label { font-size: 0.8rem; color: var(--slate); margin-top: 0.2rem; }
 
@@ -185,39 +168,36 @@
     .section-label {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
-      color: var(--blue);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      color: var(--gold);
       margin-bottom: 0.5rem;
     }
     h2 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.7rem, 4vw, 2.4rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
       margin-bottom: 1rem;
     }
     .section-intro { color: var(--slate); max-width: 540px; line-height: 1.7; margin-bottom: 3rem; }
 
     /* ── ABOUT ── */
-    #about { background: var(--navy-mid); }
+    #about { background: var(--ink-mid); }
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
     .about-text p { color: var(--slate); line-height: 1.8; margin-bottom: 1rem; }
     .about-text p strong { color: var(--white); }
     .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
     .skill-card {
-      background: var(--navy-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 6px;
       padding: 1.2rem;
+      border-left: 3px solid var(--gold);
     }
     .skill-card h4 {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 0.8rem;
       font-weight: 600;
-      color: var(--amber);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      color: var(--gold);
       margin-bottom: 0.7rem;
     }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -226,19 +206,19 @@
       color: var(--slate);
       font-size: 0.75rem;
       padding: 0.2rem 0.6rem;
-      border-radius: 4px;
+      border-radius: 3px;
       font-family: 'JetBrains Mono', monospace;
     }
-    .tag.blue { background: rgba(45,125,210,0.15); color: var(--blue-light); }
+    .tag.blue { background: var(--sage-dim); color: var(--sage); }
 
     /* ── EXPERIENCE ── */
-    #experience { background: var(--navy); }
+    #experience { background: var(--ink); }
     .timeline { position: relative; padding-left: 2rem; }
     .timeline::before {
       content: '';
       position: absolute; left: 0; top: 0; bottom: 0;
       width: 2px;
-      background: linear-gradient(to bottom, var(--blue), rgba(45,125,210,0.1));
+      background: linear-gradient(to bottom, var(--gold), rgba(224,160,48,0.08));
     }
     .timeline-item {
       position: relative;
@@ -250,9 +230,9 @@
       position: absolute; left: -2.3rem; top: 0.4rem;
       width: 12px; height: 12px;
       border-radius: 50%;
-      background: var(--blue);
-      border: 2px solid var(--navy);
-      box-shadow: 0 0 0 3px rgba(45,125,210,0.25);
+      background: var(--gold);
+      border: 2px solid var(--ink);
+      box-shadow: 0 0 0 3px rgba(224,160,48,0.2);
     }
     .timeline-meta {
       display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
@@ -261,18 +241,18 @@
     .timeline-date {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.75rem;
-      color: var(--amber);
-      background: var(--amber-dim);
+      color: var(--sage);
+      background: var(--sage-dim);
       padding: 0.15rem 0.6rem;
-      border-radius: 4px;
+      border-radius: 3px;
     }
     .timeline-co {
       font-size: 0.85rem;
       color: var(--slate);
     }
     .timeline-title {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.1rem;
+      font-family: 'Fraunces', serif;
+      font-size: 1.2rem;
       font-weight: 600;
       color: var(--white);
       margin-bottom: 0.7rem;
@@ -283,40 +263,34 @@
       font-size: 0.92rem;
       line-height: 1.65;
       padding-left: 1rem;
-      position: relative;
-      margin-bottom: 0.3rem;
-    }
-    .timeline-bullets li::before {
-      content: '→';
-      position: absolute; left: 0;
-      color: var(--blue);
-      font-size: 0.8rem;
+      border-left: 2px solid var(--border);
+      margin-bottom: 0.5rem;
     }
     .timeline-bullets li strong { color: var(--white); }
 
     /* ── PROJECTS ── */
-    #projects { background: var(--navy-mid); }
+    #projects { background: var(--ink-mid); }
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; }
     .project-card {
-      background: var(--navy-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 8px;
       padding: 1.5rem;
       display: flex; flex-direction: column;
       transition: border-color 0.2s, transform 0.2s;
     }
-    .project-card:hover { border-color: var(--blue); transform: translateY(-3px); }
+    .project-card:hover { border-color: var(--gold); transform: translateY(-3px); }
     .project-icon {
       width: 40px; height: 40px;
-      background: rgba(45,125,210,0.15);
-      border-radius: 8px;
+      background: var(--gold-dim);
+      border-radius: 6px;
       display: flex; align-items: center; justify-content: center;
       font-size: 1.2rem;
       margin-bottom: 1rem;
     }
     .project-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1rem;
+      font-family: 'Fraunces', serif;
+      font-size: 1.05rem;
       font-weight: 600;
       color: var(--white);
       margin-bottom: 0.5rem;
@@ -331,26 +305,27 @@
     .project-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
     .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
     .project-link {
-      color: var(--blue);
+      color: var(--gold);
       font-size: 0.8rem;
       text-decoration: none;
-      font-weight: 500;
+      font-weight: 600;
       white-space: nowrap;
     }
-    .project-link:hover { color: var(--blue-light); }
+    .project-link:hover { color: #F0B550; }
 
     /* ── CERTIFICATIONS ── */
-    #certifications { background: var(--navy); }
+    #certifications { background: var(--ink); }
     .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }
     .cert-card {
-      background: var(--navy-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 6px;
       padding: 1.3rem;
       display: flex; gap: 1rem; align-items: flex-start;
+      border-left: 3px solid var(--sage);
     }
     .cert-icon {
-      font-size: 1.5rem; flex-shrink: 0;
+      font-size: 1.4rem; flex-shrink: 0;
       margin-top: 0.1rem;
     }
     .cert-card h4 {
@@ -364,12 +339,12 @@
     .cert-id {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
-      color: var(--amber);
+      color: var(--gold);
       margin-top: 0.3rem;
     }
 
     /* ── CONTACT ── */
-    #contact { background: var(--navy-mid); }
+    #contact { background: var(--ink-mid); }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
     .contact-info p { color: var(--slate); line-height: 1.7; margin-bottom: 1.5rem; }
     .contact-links { display: flex; flex-direction: column; gap: 0.75rem; }
@@ -384,20 +359,21 @@
     .contact-link-icon {
       width: 36px; height: 36px;
       background: var(--slate-dim);
-      border-radius: 8px;
+      border-radius: 6px;
       display: flex; align-items: center; justify-content: center;
       font-size: 1rem;
       flex-shrink: 0;
     }
     .contact-card {
-      background: var(--navy-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 8px;
       padding: 2rem;
+      border-top: 3px solid var(--gold);
     }
     .contact-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.1rem;
+      font-family: 'Fraunces', serif;
+      font-size: 1.2rem;
       font-weight: 600;
       margin-bottom: 0.4rem;
     }
@@ -406,13 +382,13 @@
 
     /* ── FOOTER ── */
     footer {
-      padding: 1.5rem 2rem;
+      padding: 1.5rem 2rem calc(1.5rem + env(safe-area-inset-bottom, 0px));
       border-top: 1px solid var(--border);
       text-align: center;
       font-size: 0.82rem;
       color: var(--slate);
     }
-    footer span { color: var(--blue); }
+    footer span { color: var(--gold); }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 768px) {
@@ -440,7 +416,7 @@
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-grid"></div>
+  <div class="hero-strip"></div>
   <div class="hero-glow"></div>
   <div class="hero-content">
     <h1>Abdelrahman Ali<br><span class="accent">Data Analyst</span> & BI Developer</h1>
@@ -474,8 +450,8 @@
 <!-- ABOUT -->
 <section id="about">
   <div class="container">
-    <div class="section-label">// about me</div>
-    <h2>Turning Data into Decisions</h2>
+    <div class="section-label">about me</div>
+    <h2>Turning data into decisions</h2>
     <div class="about-grid">
       <div class="about-text">
         <p>I'm a <strong>Data Analyst and BI Developer</strong> based in Riyadh, Saudi Arabia, with 4+ years of experience delivering end-to-end data solutions. I specialize in building Power BI dashboards, ETL pipelines, and machine learning models that drive real business impact.</p>
@@ -534,15 +510,15 @@
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="container">
-    <div class="section-label">// work experience</div>
-    <h2>Professional Journey</h2>
+    <div class="section-label">work experience</div>
+    <h2>Professional journey</h2>
     <p class="section-intro">From agricultural analytics in Egypt to construction BI in Riyadh — building data pipelines and dashboards that reach C-level executives.</p>
     <div class="timeline">
 
       <div class="timeline-item">
         <div class="timeline-meta">
           <span class="timeline-date">Nov 2025 – Present</span>
-          <span class="timeline-co">Hadi Bin Shajaa for Contracting · Riyadh, Saudi Arabia</span>
+          <span class="timeline-co">Hadi Bin Shajaa for Contracting, Riyadh, Saudi Arabia</span>
         </div>
         <div class="timeline-title">Data Analyst – Electrical Projects</div>
         <ul class="timeline-bullets">
@@ -556,7 +532,7 @@
       <div class="timeline-item">
         <div class="timeline-meta">
           <span class="timeline-date">May 2025 – Oct 2025</span>
-          <span class="timeline-co">Juhayna · Al-Wahat & El-Wadi El-Gedid, Egypt</span>
+          <span class="timeline-co">Juhayna, Al-Wahat & El-Wadi El-Gedid, Egypt</span>
         </div>
         <div class="timeline-title">Senior Data Analyst – Agricultural Operations</div>
         <ul class="timeline-bullets">
@@ -570,7 +546,7 @@
       <div class="timeline-item">
         <div class="timeline-meta">
           <span class="timeline-date">Jun 2023 – Feb 2025</span>
-          <span class="timeline-co">Excelerate · Remote, UAE</span>
+          <span class="timeline-co">Excelerate, Remote, UAE</span>
         </div>
         <div class="timeline-title">Data Analyst</div>
         <ul class="timeline-bullets">
@@ -584,7 +560,7 @@
       <div class="timeline-item">
         <div class="timeline-meta">
           <span class="timeline-date">Nov 2020 – Jul 2021</span>
-          <span class="timeline-co">Data Science Lab (WQU) · Internship</span>
+          <span class="timeline-co">Data Science Lab (WQU), Internship</span>
         </div>
         <div class="timeline-title">Data Science Intern</div>
         <ul class="timeline-bullets">
@@ -600,8 +576,8 @@
 <!-- PROJECTS -->
 <section id="projects">
   <div class="container">
-    <div class="section-label">// projects</div>
-    <h2>Featured Work</h2>
+    <div class="section-label">projects</div>
+    <h2>Featured work</h2>
     <p class="section-intro">A selection of dashboards, pipelines, and ML solutions built across sectors.</p>
     <div class="projects-grid">
 
@@ -615,11 +591,11 @@
             <span class="tag">Databricks</span>
             <span class="tag">Odoo</span>
           </div>
-          <a href="https://drive.google.com/open?id=14dyTAGwCAGR9h4W7hYsT9JksKjSbHhjF" class="project-link" target="_blank">View →</a>
+          <a href="https://drive.google.com/open?id=14dyTAGwCAGR9h4W7hYsT9JksKjSbHhjF" class="project-link" target="_blank">View</a>
         </div>
       </div>
 
-         <div class="project-card">
+      <div class="project-card">
         <div class="project-icon">🍜</div>
         <h3>Kellogg's Noodles Sales Analysis</h3>
         <p>Evaluated managerial and regional performance across Upper Egypt, identifying high-performing strategies. Directed jumbo sales initiatives through strategic channel allocation, surpassing targets in key branches.</p>
@@ -628,7 +604,7 @@
             <span class="tag blue">Power BI</span>
             <span class="tag">Sales Analytics</span>
           </div>
-          <a href="https://drive.google.com/open?id=1cgTwqaEzjSz-W4O9tsF35OOQv0TICiXB" class="project-link" target="_blank">View →</a>
+          <a href="https://drive.google.com/open?id=1cgTwqaEzjSz-W4O9tsF35OOQv0TICiXB" class="project-link" target="_blank">View</a>
         </div>
       </div>
 
@@ -642,7 +618,7 @@
             <span class="tag">DAX</span>
             <span class="tag">Finance</span>
           </div>
-          <a href="https://drive.google.com/open?id=1vhmpz2VPwLk8VAj7Z6QSLEUboYuRawTu" class="project-link" target="_blank">View →</a>
+          <a href="https://drive.google.com/open?id=1vhmpz2VPwLk8VAj7Z6QSLEUboYuRawTu" class="project-link" target="_blank">View</a>
         </div>
       </div>
 
@@ -655,7 +631,7 @@
             <span class="tag blue">Power BI</span>
             <span class="tag">Data Viz</span>
           </div>
-          <a href="https://drive.google.com/open?id=1OXIgbs3BKrad0YTxquwUdObjf36GM0ip" class="project-link" target="_blank">View →</a>
+          <a href="https://drive.google.com/open?id=1OXIgbs3BKrad0YTxquwUdObjf36GM0ip" class="project-link" target="_blank">View</a>
         </div>
       </div>
 
@@ -682,7 +658,7 @@
             <span class="tag">Python</span>
             <span class="tag">CV</span>
           </div>
-          <a href="https://drive.google.com/open?id=19xBHyPzJUpST2LWzhPm7PftzmvQiYeYM" class="project-link" target="_blank">View →</a>
+          <a href="https://drive.google.com/open?id=19xBHyPzJUpST2LWzhPm7PftzmvQiYeYM" class="project-link" target="_blank">View</a>
         </div>
       </div>
 
@@ -719,7 +695,7 @@
 <!-- CERTIFICATIONS -->
 <section id="certifications">
   <div class="container">
-    <div class="section-label">// certifications</div>
+    <div class="section-label">certifications</div>
     <h2>Credentials</h2>
     <div class="certs-grid">
 
@@ -764,8 +740,8 @@
 <!-- CONTACT -->
 <section id="contact">
   <div class="container">
-    <div class="section-label">// contact</div>
-    <h2>Get In Touch</h2>
+    <div class="section-label">contact</div>
+    <h2>Get in touch</h2>
     <div class="contact-grid">
       <div class="contact-info">
         <p>Open to Data Analyst, BI Developer, and Data Engineer roles in Saudi Arabia and the UAE. Let's connect.</p>
@@ -795,7 +771,7 @@
       <div class="contact-card">
         <h3>Looking for a Data Analyst?</h3>
         <p>I'm available for full-time roles and project-based consulting. I'll get back to you within 24 hours.</p>
-        <a href="mailto:abdelrahman2556250@gmail.com" class="btn-primary">Send a Message →</a>
+        <a href="mailto:abdelrahman2556250@gmail.com" class="btn-primary">Send a message</a>
       </div>
     </div>
   </div>
@@ -807,7 +783,6 @@
 </footer>
 
 <script>
-  // Terminal typing effect
   const phrases = [
     'Power BI · DAX · Power Query',
     'Python · Pandas · Scikit-learn',
@@ -829,7 +804,6 @@
   }
   type();
 
-  // Smooth scroll offset for fixed nav
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const target = document.querySelector(a.getAttribute('href'));
