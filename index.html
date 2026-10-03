@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Abdelrahman Ali — Data Analyst & BI Developer</title>
+  <title>Abdelrahman Ali — Data Analyst | BI Specialist | Data Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:ital,wght@0,400;0,600;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
@@ -100,6 +100,12 @@
       margin-bottom: 1rem;
     }
     h1 .accent { font-style: normal; color: var(--gold); font-weight: 600; }
+    .hero-sub {
+      font-size: 1rem;
+      color: var(--slate);
+      margin-bottom: 1rem;
+      letter-spacing: 0.02em;
+    }
     .hero-terminal {
       font-family: 'JetBrains Mono', monospace;
       font-size: 1rem;
@@ -119,7 +125,7 @@
     .hero-desc {
       color: var(--slate);
       font-size: 1.05rem;
-      max-width: 580px;
+      max-width: 620px;
       margin: 0 auto 2.5rem;
       line-height: 1.7;
     }
@@ -246,10 +252,7 @@
       padding: 0.15rem 0.6rem;
       border-radius: 3px;
     }
-    .timeline-co {
-      font-size: 0.85rem;
-      color: var(--slate);
-    }
+    .timeline-co { font-size: 0.85rem; color: var(--slate); }
     .timeline-title {
       font-family: 'Fraunces', serif;
       font-size: 1.2rem;
@@ -324,10 +327,7 @@
       display: flex; gap: 1rem; align-items: flex-start;
       border-left: 3px solid var(--sage);
     }
-    .cert-icon {
-      font-size: 1.4rem; flex-shrink: 0;
-      margin-top: 0.1rem;
-    }
+    .cert-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 0.1rem; }
     .cert-card h4 {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 0.95rem;
@@ -341,7 +341,17 @@
       font-size: 0.72rem;
       color: var(--gold);
       margin-top: 0.3rem;
+      word-break: break-all;
     }
+    .cert-link {
+      display: inline-block;
+      margin-top: 0.4rem;
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .cert-link:hover { color: #F0B550; }
 
     /* ── CONTACT ── */
     #contact { background: var(--ink-mid); }
@@ -354,6 +364,7 @@
       text-decoration: none;
       font-size: 0.92rem;
       transition: color 0.2s;
+      word-break: break-all;
     }
     .contact-link:hover { color: var(--white); }
     .contact-link-icon {
@@ -419,17 +430,18 @@
   <div class="hero-strip"></div>
   <div class="hero-glow"></div>
   <div class="hero-content">
-    <h1>Abdelrahman Ali<br><span class="accent">Data Analyst</span> & BI Developer</h1>
+    <h1>Abdelrahman Ali<br><span class="accent">Data Analyst</span> & BI Specialist</h1>
+    <p class="hero-sub">Data Analyst | Business Intelligence Specialist | Data Engineer</p>
     <div class="hero-terminal" id="terminal-text"><span class="cursor"></span></div>
-    <p class="hero-desc">4+ years turning raw data into executive-level decisions. Power BI · Python · SQL · Databricks · Odoo ERP. Building end-to-end solutions across construction, agriculture, and e-commerce.</p>
+    <p class="hero-desc">4+ years transforming operational and business data into actionable insights. Power BI · DAX · SQL · Python · Databricks · Odoo ERP — ETL, data modeling, reporting automation, and predictive analytics.</p>
     <div class="hero-actions">
-      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#experience" class="btn-primary">View Experience</a>
       <a href="mailto:abdelrahman2556250@gmail.com" class="btn-outline">Get In Touch</a>
     </div>
     <div class="hero-stats">
       <div class="stat-item">
         <div class="stat-num">70%</div>
-        <div class="stat-label">Reduced manual reporting</div>
+        <div class="stat-label">Less manual reporting time</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">35%</div>
@@ -454,52 +466,79 @@
     <h2>Turning data into decisions</h2>
     <div class="about-grid">
       <div class="about-text">
-        <p>I'm a <strong>Data Analyst and BI Developer</strong> based in Riyadh, Saudi Arabia, with 4+ years of experience delivering end-to-end data solutions. I specialize in building Power BI dashboards, ETL pipelines, and machine learning models that drive real business impact.</p>
-        <p>Currently at <strong>Hadi Bin Shajaa for Contracting</strong>, I work across electrical construction projects — monitoring budgets, resource allocation, and KPIs through automated pipelines connecting Odoo ERP to Databricks.</p>
-        <p>My background spans <strong>construction, agriculture, and e-commerce</strong>, giving me a broad toolkit to extract insights from complex, multi-source datasets. I hold a B.Sc. in Computer and Information Technology (Software Engineering) from Mansoura University.</p>
+        <p>I'm a <strong>Data Analyst and Business Intelligence Specialist</strong> based in Riyadh, Saudi Arabia, with over 4 years of experience transforming operational and business data into insights that support decision-making and performance improvement.</p>
+        <p>Currently at <strong>Hadi Bin Shujaa Contracting Company</strong>, I work on electrical projects — monitoring budgets, resources, procurement, and schedules, with ETL pipelines from Odoo ERP into Databricks.</p>
+        <p>My experience spans <strong>construction, agriculture, and sales analytics</strong>: scalable analytical solutions, better data quality, streamlined reporting, and translating business requirements into measurable outcomes.</p>
+        <p><strong>Education:</strong> B.Sc. in Computer Science and Information Technology (Software Engineering), Mansoura University, Egypt (2017 – 2021), Grade: Good+.</p>
       </div>
       <div class="skills-grid">
         <div class="skill-card">
-          <h4>Visualization</h4>
+          <h4>Data Analysis</h4>
+          <div class="skill-tags">
+            <span class="tag blue">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Statistical Modeling</span>
+            <span class="tag">A/B Testing</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>Business Intelligence</h4>
           <div class="skill-tags">
             <span class="tag blue">Power BI</span>
             <span class="tag blue">DAX</span>
             <span class="tag">Power Query</span>
             <span class="tag">Tableau</span>
-            <span class="tag">Streamlit</span>
+            <span class="tag">KPI Reporting</span>
+            <span class="tag">Data Storytelling</span>
           </div>
         </div>
         <div class="skill-card">
-          <h4>Analysis</h4>
+          <h4>Databases</h4>
           <div class="skill-tags">
-            <span class="tag blue">Python</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">NumPy</span>
             <span class="tag blue">SQL</span>
-            <span class="tag">Excel</span>
-            <span class="tag">A/B Testing</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL Server</span>
           </div>
         </div>
         <div class="skill-card">
-          <h4>Engineering</h4>
+          <h4>Data Engineering</h4>
           <div class="skill-tags">
+            <span class="tag blue">ETL</span>
             <span class="tag blue">Databricks</span>
-            <span class="tag">Delta Tables</span>
-            <span class="tag">Azure ADF</span>
-            <span class="tag">Odoo ERP</span>
-            <span class="tag">ETL</span>
-            <span class="tag">Git</span>
+            <span class="tag">Kestra</span>
+            <span class="tag">Data Pipelines</span>
+            <span class="tag">Data Cleaning</span>
+            <span class="tag">Data Transformation</span>
+            <span class="tag">Data Validation</span>
+            <span class="tag">Data Governance</span>
           </div>
         </div>
         <div class="skill-card">
-          <h4>ML / Cloud</h4>
+          <h4>Machine Learning</h4>
           <div class="skill-tags">
-            <span class="tag">Scikit-learn</span>
-            <span class="tag blue">Azure</span>
-            <span class="tag">GCP</span>
             <span class="tag">Regression</span>
             <span class="tag">Clustering</span>
+            <span class="tag">Neural Networks</span>
+            <span class="tag">Anomaly Detection</span>
+            <span class="tag">Predictive Modeling</span>
+            <span class="tag">Time Series</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h4>Cloud, Tools & Languages</h4>
+          <div class="skill-tags">
+            <span class="tag blue">Azure</span>
+            <span class="tag">GCP</span>
             <span class="tag">Flask</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Odoo ERP</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Arabic (Native)</span>
+            <span class="tag">English (A2)</span>
           </div>
         </div>
       </div>
@@ -512,34 +551,32 @@
   <div class="container">
     <div class="section-label">work experience</div>
     <h2>Professional journey</h2>
-    <p class="section-intro">From agricultural analytics in Egypt to construction BI in Riyadh — building data pipelines and dashboards that reach C-level executives.</p>
+    <p class="section-intro">From agricultural analytics in Egypt to construction BI in Riyadh.</p>
     <div class="timeline">
 
       <div class="timeline-item">
         <div class="timeline-meta">
           <span class="timeline-date">Nov 2025 – Present</span>
-          <span class="timeline-co">Hadi Bin Shajaa for Contracting, Riyadh, Saudi Arabia</span>
+          <span class="timeline-co">Hadi Bin Shujaa Contracting Company, Riyadh, Saudi Arabia</span>
         </div>
         <div class="timeline-title">Data Analyst – Electrical Projects</div>
         <ul class="timeline-bullets">
-          <li>Analyzed electrical construction project data via <strong>Odoo ERP</strong> — budgets, timelines, resource allocation, procurement.</li>
-          <li>Built Power BI dashboards with advanced <strong>DAX measures</strong> tracking cost variance, milestone completion, and labor efficiency for real-time executive decision-making.</li>
-          <li>Designed automated <strong>ETL pipelines</strong> extracting from Odoo (Projects, Accounting, Inventory) into Databricks Delta tables.</li>
-          <li>Collaborated daily with engineering teams to translate field operations into actionable stakeholder reports.</li>
+          <li>Analyzed <strong>Odoo ERP</strong> data to monitor project budgets, resources, procurement, and schedules, strengthening operational visibility and execution control.</li>
+          <li>Developed <strong>Power BI dashboards</strong> using DAX to track KPIs, cost variances, project completion, and workforce efficiency, providing actionable insights for executive monitoring.</li>
+          <li>Engineered <strong>ETL pipelines</strong> to integrate project, accounting, and inventory data from Odoo into Databricks, preparing multi-source datasets for advanced analytics, forecasting, and financial reporting.</li>
         </ul>
       </div>
 
       <div class="timeline-item">
         <div class="timeline-meta">
           <span class="timeline-date">May 2025 – Oct 2025</span>
-          <span class="timeline-co">Juhayna, Al-Wahat & El-Wadi El-Gedid, Egypt</span>
+          <span class="timeline-co">Juhayna, Al Wahat and New Valley, Egypt</span>
         </div>
-        <div class="timeline-title">Senior Data Analyst – Agricultural Operations</div>
+        <div class="timeline-title">Data Analyst</div>
         <ul class="timeline-bullets">
-          <li>Led analysis covering crop planning, irrigation scheduling, and livestock performance monitoring for large-scale farm operations.</li>
-          <li>Developed interactive Power BI dashboards tracking <strong>10+ farm KPIs</strong> including yield per hectare, water consumption efficiency, and livestock health anomalies.</li>
-          <li>Applied ML models (regression, anomaly detection) using <strong>Python & Scikit-learn</strong>, improving data accuracy by <strong>35%</strong>.</li>
-          <li>Integrated SQL-based automated reporting, eliminating manual data collection and improving governance.</li>
+          <li>Analyzed agricultural and operational data to support crop planning, irrigation scheduling, and livestock performance monitoring across large-scale agricultural operations.</li>
+          <li>Designed Power BI dashboards tracking <strong>10+ KPIs</strong>, including yield per hectare, water consumption efficiency, and livestock health indicators.</li>
+          <li>Developed predictive analytics using <strong>Python & Scikit-learn</strong> (regression, anomaly detection), contributing to a <strong>35% improvement in data accuracy</strong> and reducing reliance on manual data collection through SQL-based reporting automation.</li>
         </ul>
       </div>
 
@@ -550,22 +587,9 @@
         </div>
         <div class="timeline-title">Data Analyst</div>
         <ul class="timeline-bullets">
-          <li>Built <strong>10+ Power BI dashboards</strong> using DAX and Power Query, increasing stakeholder engagement by <strong>30%</strong>.</li>
-          <li>Automated reporting pipelines integrating 5+ data sources at 95% accuracy, reducing manual report time by <strong>70%</strong>.</li>
-          <li>Developed predictive models and <strong>time-series forecasts</strong> contributing to a 15% revenue increase.</li>
-          <li>Optimized SQL Server queries for ETL, increasing team productivity by <strong>20%</strong>.</li>
-        </ul>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-meta">
-          <span class="timeline-date">Nov 2020 – Jul 2021</span>
-          <span class="timeline-co">Data Science Lab (WQU), Internship</span>
-        </div>
-        <div class="timeline-title">Data Science Intern</div>
-        <ul class="timeline-bullets">
-          <li>Completed <strong>8 end-to-end projects</strong> including real estate price prediction, earthquake analysis, A/B testing, and financial forecasting.</li>
-          <li>Applied Python, SQL, and Flask to build data pipelines addressing real-world business challenges.</li>
+          <li>Translated business requirements into interactive analytical solutions by developing <strong>10+ Power BI dashboards</strong> using DAX and Power Query, increasing stakeholder engagement by <strong>30%</strong>.</li>
+          <li>Automated reporting workflows and integrated <strong>5+ data sources</strong> with 95% accuracy, reducing manual reporting time by <strong>70%</strong>.</li>
+          <li>Performed predictive and time-series analysis using Python, optimized SQL Server queries, and processed data with Pandas, NumPy, and Excel — contributing to improved sales forecasting accuracy, a <strong>15% increase in revenue</strong>, and a <strong>20% increase in team productivity</strong>.</li>
         </ul>
       </div>
 
@@ -577,113 +601,110 @@
 <section id="projects">
   <div class="container">
     <div class="section-label">projects</div>
-    <h2>Featured work</h2>
-    <p class="section-intro">A selection of dashboards, pipelines, and ML solutions built across sectors.</p>
+    <h2>Analytics projects</h2>
+    <p class="section-intro">Selected analytics and BI projects.</p>
     <div class="projects-grid">
 
       <div class="project-card">
         <div class="project-icon">🏗️</div>
-        <h3>Hadi Bin Shajaa BI Dashboard</h3>
-        <p>End-to-end Power BI solution for electrical construction projects. Tracks cost variance, milestone completion, and labor efficiency with real-time Odoo ERP integration via Databricks Delta tables.</p>
+        <h3>Hadi Bin Shujaa BI Dashboard</h3>
+        <p>Power BI solution for electrical construction projects, tracking cost variances, project completion, and workforce efficiency, built on Odoo ERP data prepared through Databricks.</p>
         <div class="project-footer">
           <div class="project-tags">
             <span class="tag blue">Power BI</span>
             <span class="tag">Databricks</span>
             <span class="tag">Odoo</span>
           </div>
-          <a href="https://drive.google.com/open?id=14dyTAGwCAGR9h4W7hYsT9JksKjSbHhjF" class="project-link" target="_blank">View</a>
+          <a href="https://drive.google.com/open?id=14dyTAGwCAGR9h4W7hYsT9JksKjSbHhjF" class="project-link" target="_blank" rel="noopener">View</a>
         </div>
       </div>
 
       <div class="project-card">
         <div class="project-icon">🍜</div>
         <h3>Kellogg's Noodles Sales Analysis</h3>
-        <p>Evaluated managerial and regional performance across Upper Egypt, identifying high-performing strategies. Directed jumbo sales initiatives through strategic channel allocation, surpassing targets in key branches.</p>
+        <p>Analyzed regional, departmental, distribution-channel, and Jumbo product sales performance to identify performance trends and growth opportunities, supporting operational efficiency and sales strategy.</p>
         <div class="project-footer">
           <div class="project-tags">
             <span class="tag blue">Power BI</span>
             <span class="tag">Sales Analytics</span>
           </div>
-          <a href="https://drive.google.com/open?id=1cgTwqaEzjSz-W4O9tsF35OOQv0TICiXB" class="project-link" target="_blank">View</a>
+          <a href="https://drive.google.com/open?id=1cgTwqaEzjSz-W4O9tsF35OOQv0TICiXB" class="project-link" target="_blank" rel="noopener">View</a>
         </div>
       </div>
 
       <div class="project-card">
         <div class="project-icon">📈</div>
         <h3>Trading Analysis Dashboard</h3>
-        <p>Interactive Power BI trading analytics dashboard with advanced DAX measures for financial metrics, trend analysis, and performance tracking across trading operations.</p>
+        <p>Interactive Power BI dashboard with DAX measures for financial metrics, trend analysis, and performance tracking across trading operations.</p>
         <div class="project-footer">
           <div class="project-tags">
             <span class="tag blue">Power BI</span>
             <span class="tag">DAX</span>
             <span class="tag">Finance</span>
           </div>
-          <a href="https://drive.google.com/open?id=1vhmpz2VPwLk8VAj7Z6QSLEUboYuRawTu" class="project-link" target="_blank">View</a>
+          <a href="https://drive.google.com/open?id=1vhmpz2VPwLk8VAj7Z6QSLEUboYuRawTu" class="project-link" target="_blank" rel="noopener">View</a>
         </div>
       </div>
 
       <div class="project-card">
         <div class="project-icon">🌍</div>
         <h3>World Happiness Ranking Dashboard</h3>
-        <p>Power BI report visualizing global happiness indices across countries, featuring geographic maps, trend analysis, and comparative metrics with interactive filtering by region and year.</p>
+        <p>Power BI report visualizing global happiness rankings across countries, with maps, trends, and comparative metrics filtered by region and year.</p>
         <div class="project-footer">
           <div class="project-tags">
             <span class="tag blue">Power BI</span>
             <span class="tag">Data Viz</span>
           </div>
-          <a href="https://drive.google.com/open?id=1OXIgbs3BKrad0YTxquwUdObjf36GM0ip" class="project-link" target="_blank">View</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-icon">📉</div>
-        <h3>Sales Forecasting Model</h3>
-        <p>Time-series forecasting model in Python predicting monthly sales with 90% accuracy, enabling optimized inventory and production planning. Contributed to a 15% revenue increase at Excelerate.</p>
-        <div class="project-footer">
-          <div class="project-tags">
-            <span class="tag blue">Python</span>
-            <span class="tag">Scikit-learn</span>
-            <span class="tag">Forecasting</span>
-          </div>
+          <a href="https://drive.google.com/open?id=1OXIgbs3BKrad0YTxquwUdObjf36GM0ip" class="project-link" target="_blank" rel="noopener">View</a>
         </div>
       </div>
 
       <div class="project-card">
         <div class="project-icon">🧠</div>
         <h3>Deep Fake Detection</h3>
-        <p>Computer vision project for detecting AI-generated deepfake media. Applied deep learning techniques for binary classification of authentic vs. manipulated visual content.</p>
+        <p>Deep learning project for detecting manipulated media, classifying authentic versus deepfake visual content.</p>
         <div class="project-footer">
           <div class="project-tags">
             <span class="tag blue">Deep Learning</span>
             <span class="tag">Python</span>
-            <span class="tag">CV</span>
           </div>
-          <a href="https://drive.google.com/open?id=19xBHyPzJUpST2LWzhPm7PftzmvQiYeYM" class="project-link" target="_blank">View</a>
+          <a href="https://drive.google.com/open?id=19xBHyPzJUpST2LWzhPm7PftzmvQiYeYM" class="project-link" target="_blank" rel="noopener">View</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">📊</div>
+        <h3>Business Intelligence Dashboard (Streamlit)</h3>
+        <p>Interactive business analytics application built with Streamlit, Hydralit Components, and Pandas, enabling dynamic data exploration and generating operational insights.</p>
+        <div class="project-footer">
+          <div class="project-tags">
+            <span class="tag blue">Streamlit</span>
+            <span class="tag">Pandas</span>
+          </div>
         </div>
       </div>
 
       <div class="project-card">
         <div class="project-icon">👥</div>
         <h3>Customer Segmentation</h3>
-        <p>K-means clustering model segmenting customers by purchasing behavior. Output directly improved targeted marketing strategies by identifying distinct buyer personas within large transaction datasets.</p>
+        <p>Applied the K-means clustering algorithm to identify customer behavior patterns and create homogeneous segments, supporting targeted marketing strategies and customer analysis.</p>
         <div class="project-footer">
           <div class="project-tags">
             <span class="tag blue">Python</span>
             <span class="tag">K-Means</span>
-            <span class="tag">ML</span>
           </div>
         </div>
       </div>
 
       <div class="project-card">
-        <div class="project-icon">🤖</div>
-        <h3>Bright Chatbot – Arabic AI Assistant</h3>
-        <p>Arabic-language AI assistant built with Flask and Hugging Face Transformers for NLP tasks. Supports Arabic text understanding and generation for business Q&A use cases.</p>
+        <div class="project-icon">🤝</div>
+        <h3>Business Partner Data Analysis</h3>
+        <p>Processed and analyzed partner, contract, order, and inventory data using cleaning, transformation, and visualization techniques to identify trends, anomalies, and opportunities for operational and inventory improvements.</p>
         <div class="project-footer">
           <div class="project-tags">
-            <span class="tag blue">Flask</span>
-            <span class="tag">NLP</span>
-            <span class="tag">Arabic</span>
+            <span class="tag blue">Python</span>
+            <span class="tag">Data Cleaning</span>
+            <span class="tag">Visualization</span>
           </div>
         </div>
       </div>
@@ -695,7 +716,7 @@
 <!-- CERTIFICATIONS -->
 <section id="certifications">
   <div class="container">
-    <div class="section-label">certifications</div>
+    <div class="section-label">certifications & training</div>
     <h2>Credentials</h2>
     <div class="certs-grid">
 
@@ -703,7 +724,7 @@
         <div class="cert-icon">🎓</div>
         <div>
           <h4>Data Analysis – ITI</h4>
-          <p>Information Technology Institute · Hands-on training in Python, SQL, and Power BI with real-world projects.</p>
+          <p>Information Technology Institute · Practical training in Python, SQL, and Power BI.</p>
         </div>
       </div>
 
@@ -711,7 +732,7 @@
         <div class="cert-icon">🔬</div>
         <div>
           <h4>HCIA-AI – Huawei</h4>
-          <p>Huawei Certified ICT Associate in Artificial Intelligence — covering ML fundamentals, neural networks, and AI engineering.</p>
+          <p>Huawei Certified ICT Associate in Artificial Intelligence.</p>
           <div class="cert-id">ID: 010102001808054811409</div>
         </div>
       </div>
@@ -720,16 +741,27 @@
         <div class="cert-icon">📊</div>
         <div>
           <h4>Power Query & Data Modeling</h4>
-          <p>Data Science 365 — advanced Power Query transformations and star schema data modeling for Power BI.</p>
+          <p>Data Science 365</p>
           <div class="cert-id">ID: 2801875EF6</div>
         </div>
       </div>
 
       <div class="cert-card">
-        <div class="cert-icon">🌐</div>
+        <div class="cert-icon">⚙️</div>
         <div>
-          <h4>WorldQuant University – Applied DS Lab</h4>
-          <p>8 end-to-end data science projects covering real estate prediction, financial forecasting, and A/B testing.</p>
+          <h4>Data Pipeline with Kestra</h4>
+          <p>Kestra course</p>
+          <a href="https://mycourse.app/IbdgL9F41CdLVWMv5" class="cert-link" target="_blank" rel="noopener">View credential</a>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">🧩</div>
+        <div>
+          <h4>Kestra Fundamentals</h4>
+          <p>Kestra course</p>
+          <div class="cert-id">ID: 6a8d618ed163d952530ecc80</div>
+          <a href="https://mycourse.app/tgAC7qSo8ArSqJW66" class="cert-link" target="_blank" rel="noopener">View credential</a>
         </div>
       </div>
 
@@ -744,7 +776,7 @@
     <h2>Get in touch</h2>
     <div class="contact-grid">
       <div class="contact-info">
-        <p>Open to Data Analyst, BI Developer, and Data Engineer roles in Saudi Arabia and the UAE. Let's connect.</p>
+        <p>Open to Data Analyst, Business Intelligence, and Data Engineering opportunities. Let's connect.</p>
         <div class="contact-links">
           <a href="mailto:abdelrahman2556250@gmail.com" class="contact-link">
             <div class="contact-link-icon">📧</div>
@@ -754,23 +786,27 @@
             <div class="contact-link-icon">📱</div>
             +966 569 191 734
           </a>
-          <a href="https://www.linkedin.com/in/abdelrahman-ali-586584216/" class="contact-link" target="_blank">
+          <a href="https://www.linkedin.com/in/abdelrahman-ali-586584216" class="contact-link" target="_blank" rel="noopener">
             <div class="contact-link-icon">💼</div>
             linkedin.com/in/abdelrahman-ali-586584216
           </a>
-          <a href="https://www.kaggle.com/abdelrahmanalimo" class="contact-link" target="_blank">
+          <a href="https://github.com/abdelrahman-Ali-moh" class="contact-link" target="_blank" rel="noopener">
+            <div class="contact-link-icon">💻</div>
+            github.com/abdelrahman-Ali-moh
+          </a>
+          <a href="https://www.kaggle.com/abdelrahmanalimo" class="contact-link" target="_blank" rel="noopener">
             <div class="contact-link-icon">🏆</div>
             kaggle.com/abdelrahmanalimo
           </a>
-          <a class="contact-link">
+          <div class="contact-link">
             <div class="contact-link-icon">📍</div>
             Riyadh, Saudi Arabia
-          </a>
+          </div>
         </div>
       </div>
       <div class="contact-card">
         <h3>Looking for a Data Analyst?</h3>
-        <p>I'm available for full-time roles and project-based consulting. I'll get back to you within 24 hours.</p>
+        <p>Feel free to reach out about roles or collaboration.</p>
         <a href="mailto:abdelrahman2556250@gmail.com" class="btn-primary">Send a message</a>
       </div>
     </div>
@@ -779,14 +815,14 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>Designed & built by <span>Abdelrahman Ali Mohamed Ali</span> · Riyadh, Saudi Arabia · 2025</p>
+  <p>Designed & built by <span>Abdelrahman Ali Mohamed Ali</span> · Riyadh, Saudi Arabia · 2026</p>
 </footer>
 
 <script>
   const phrases = [
     'Power BI · DAX · Power Query',
     'Python · Pandas · Scikit-learn',
-    'SQL · Databricks · Delta Tables',
+    'SQL · Databricks · Kestra',
     'ETL Pipelines · Azure · Odoo ERP',
   ];
   let pi = 0, ci = 0, deleting = false;
