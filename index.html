@@ -267,8 +267,15 @@ open('https://wa.me/'+WA+'?text='+encodeURIComponent(`Hello Abdelrahman, I'm ${n
 $('#cf').onsubmit=async ev=>{ev.preventDefault();const n=f.n.value.trim(),e=f.e.value.trim(),m=f.m.value.trim();
 if(!n||!/^\S+@\S+\.\S+$/.test(e)||!m){say('Please fill in name, a valid email, and message.','er');return}
 if(ev.target.elements._honey.value)return;const b=$('#be');b.disabled=true;say('Sending…');
-try{const r=await fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n,email:e,message:m,_subject:'Portfolio message from '+n,_replyto:e,_template:'table'})});const d=await r.json();
-if(r.ok&&(d.success===true||d.success==='true')){say('Message sent. Thank you!','ok');ev.target.reset()}else throw 0}catch(x){say('Could not send. Try WhatsApp or email me directly.','er')}b.disabled=false};
+const fb=()=>{location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+e+')');say('Could not send automatically. Opening your email app instead — or use WhatsApp.','er')};
+const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),12000);
+try{if(location.protocol=='file:')throw 0;
+const r=await fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n,email:e,message:m,_subject:'Portfolio message from '+n,_replyto:e,_template:'table',_captcha:'false'})});
+const d=await r.json().catch(()=>({}));
+if(/activ/i.test(d.message||''))say('Almost done: an activation email was sent to the site owner. Please also message via WhatsApp for now.','ok');
+else if(r.ok&&(d.success===true||d.success==='true')){say('Message sent. Thank you!','ok');ev.target.reset()}else fb()}
+catch(x){fb()}
+clearTimeout(tm);b.disabled=false};
 </script>
 </body>
 </html>
