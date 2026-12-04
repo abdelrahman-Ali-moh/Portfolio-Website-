@@ -259,7 +259,8 @@ document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n;let v=0
 const secs=[...document.querySelectorAll('section[id]')],ln=[...document.querySelectorAll('.links a')],up=$('#up');
 addEventListener('scroll',()=>{const y=scrollY+120;let cur='';secs.forEach(s=>{if(s.offsetTop<=y)cur=s.id});ln.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+cur&&!a.classList.contains('hire')));up.classList.toggle('s',scrollY>600)},{passive:true});
 up.onclick=()=>scrollTo({top:0,behavior:'smooth'});
-/* ---- CONTACT: email (FormSubmit) or WhatsApp ---- */
+/* ---- CONTACT: email (Web3Forms) or WhatsApp ---- */
+const KEY='a36dae08-f68a-4def-873e-00ce9f9afb0c';
 const WA='966569191734',MAIL='abdelrahman2556250@gmail.com',st=$('#st'),f={n:$('#fn'),e:$('#fe'),m:$('#fm')};
 const say=(t,c)=>{st.textContent=t;st.className=c||''};
 $('#bw').onclick=()=>{const n=f.n.value.trim(),m=f.m.value.trim(),e=f.e.value.trim();if(!n||!m){say('Please enter your name and message.','er');return}
@@ -269,11 +270,10 @@ if(!n||!/^\S+@\S+\.\S+$/.test(e)||!m){say('Please fill in name, a valid email, a
 if(ev.target.elements._honey.value)return;const b=$('#be');b.disabled=true;say('Sending…');
 const fb=()=>{location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+e+')');say('Could not send automatically. Opening your email app instead — or use WhatsApp.','er')};
 const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),12000);
-try{if(location.protocol=='file:')throw 0;
-const r=await fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n,email:e,message:m,_subject:'Portfolio message from '+n,_replyto:e,_template:'table',_captcha:'false'})});
+try{if(location.protocol=='file:'||KEY.startsWith('PUT_'))throw 0;
+const r=await fetch('https://api.web3forms.com/submit',{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'Portfolio message from '+n,from_name:'Portfolio Website',name:n,email:e,message:m,botcheck:''})});
 const d=await r.json().catch(()=>({}));
-if(/activ/i.test(d.message||''))say('Almost done: an activation email was sent to the site owner. Please also message via WhatsApp for now.','ok');
-else if(r.ok&&(d.success===true||d.success==='true')){say('Message sent. Thank you!','ok');ev.target.reset()}else fb()}
+if(r.ok&&d.success){say('Message sent. Thank you!','ok');ev.target.reset()}else fb()}
 catch(x){fb()}
 clearTimeout(tm);b.disabled=false};
 </script>
