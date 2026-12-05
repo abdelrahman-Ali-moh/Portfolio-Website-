@@ -8,7 +8,7 @@
 <meta name="author" content="Abdelrahman Ali Mohamed Ali" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#118DFF" />
-<link rel="canonical" href="https://abdelrahman-ali-moh.github.io/" />
+<link rel="canonical" href="https://abdelrahman-ali-moh.github.io/Portfolio-Website/" />
 
 <!-- Favicon -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -22,14 +22,14 @@
 <meta property="og:site_name" content="Abdelrahman Ali" />
 <meta property="og:title" content="Abdelrahman Ali | Data Analyst & BI Developer" />
 <meta property="og:description" content="Power BI dashboards and ETL pipelines (Odoo → Databricks) for construction and operations. Based in Riyadh." />
-<meta property="og:url" content="https://abdelrahman-ali-moh.github.io/" />
-<meta property="og:image" content="https://abdelrahman-ali-moh.github.io/og-image.png" />
+<meta property="og:url" content="https://abdelrahman-ali-moh.github.io/Portfolio-Website/" />
+<meta property="og:image" content="https://abdelrahman-ali-moh.github.io/Portfolio-Website/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Abdelrahman Ali | Data Analyst & BI Developer" />
 <meta name="twitter:description" content="Power BI, SQL, Python, Databricks. Based in Riyadh." />
-<meta name="twitter:image" content="https://abdelrahman-ali-moh.github.io/og-image.png" />
+<meta name="twitter:image" content="https://abdelrahman-ali-moh.github.io/Portfolio-Website/og-image.png" />
 
 <!-- Structured data -->
 <script type="application/ld+json">
@@ -37,8 +37,8 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Abdelrahman Ali Mohamed Ali",
-  "url": "https://abdelrahman-ali-moh.github.io/",
-  "image": "https://abdelrahman-ali-moh.github.io/og-image.png",
+  "url": "https://abdelrahman-ali-moh.github.io/Portfolio-Website/",
+  "image": "https://abdelrahman-ali-moh.github.io/Portfolio-Website/og-image.png",
   "jobTitle": "Data Analyst & BI Developer",
   "description": "Data Analyst and BI Developer building Power BI dashboards and ETL pipelines from Odoo ERP into Databricks.",
   "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
@@ -208,7 +208,7 @@ footer{border-top:1px solid var(--line);padding:1.8rem 0 calc(1.8rem + env(safe-
 <p>Strong in <strong>Power BI (DAX, Power Query), SQL, and Python</strong>. At Hadi Bin Shujaa for Contracting I'm building ETL pipelines from Odoo ERP into Databricks to support cost, procurement, and project-performance reporting.</p>
 <p><strong>Education:</strong> B.Sc. in Computer and Information Technology (Software Engineering), Mansoura University, Egypt, 2017–2021 · Grade: Good+.</p>
 <p><strong>Languages:</strong> Arabic · English</p>
-<figure class="adv rv" id="adv" tabindex="0" role="button" aria-label="Open my motto image"><img src="motto.jpg" alt="Motto: Resist what you hate to reach what you love" loading="lazy" /><figcaption><small>Words I live by</small><q lang="ar">قاوم ما تكره لتصل إلى ما تحب</q></figcaption></figure>
+<figure class="adv rv" id="adv" tabindex="0" role="button" aria-label="Open my motto image"><img src="motto.jpg" alt="Motto: Resist what you hate to reach what you love" loading="lazy" onerror="this.style.display='none'" /><figcaption><small>Words I live by</small><q lang="ar">قاوم ما تكره لتصل إلى ما تحب</q></figcaption></figure>
 </div>
 <div class="skills rv" id="sk"></div>
 </div></section>
@@ -302,7 +302,7 @@ $('#pg').onclick=e=>{const c=e.target.closest('.pc');if(c)openP(c.dataset.i)};
 $('#pg').onkeydown=e=>{if(e.key=='Enter'){const c=e.target.closest('.pc');if(c)openP(c.dataset.i)}};
 $('#mx').onclick=()=>md.classList.remove('o');md.onclick=e=>{if(e.target==md)md.classList.remove('o')};document.onkeydown=e=>{if(e.key=='Escape')md.classList.remove('o')};
 
-const adv=$('#adv'),openAdv=()=>{$('#mv').style.cssText='aspect-ratio:auto;background:#0b0b0b;display:flex;justify-content:center';$('#mv').innerHTML=`<img src="${adv.querySelector('img').src}" alt="Motto" style="width:auto;max-width:100%;max-height:68vh;object-fit:contain">`;$('#mc').innerHTML='<div class="tags" style="margin-bottom:.8rem"><span class="t h">Words I live by</span></div><h3 dir="rtl" lang="ar">قاوم ما تكره لتصل إلى ما تحب</h3><p>Resist what you hate to reach what you love.</p>';md.classList.add('o')};
+const adv=$('#adv'),openAdv=()=>{const im=adv.querySelector('img'),ok=im&&im.style.display!='none'&&im.naturalWidth>0;$('#mv').style.cssText=ok?'aspect-ratio:auto;background:#0b0b0b;display:flex;justify-content:center':'display:none';$('#mv').innerHTML=ok?`<img src="${im.src}" alt="Motto" style="width:auto;max-width:100%;max-height:68vh;object-fit:contain">`:'';$('#mc').innerHTML='<div class="tags" style="margin-bottom:.8rem"><span class="t h">Words I live by</span></div><h3 dir="rtl" lang="ar">قاوم ما تكره لتصل إلى ما تحب</h3><p>Resist what you hate to reach what you love.</p>';md.classList.add('o')};
 adv.onclick=openAdv;adv.onkeydown=e=>{if(e.key=='Enter')openAdv()};
 /* ---- UI ---- */
 const th=$('#tg'),root=document.documentElement;
